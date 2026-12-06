@@ -1,0 +1,11 @@
+# Dataset (unduh sendiri, lihat README)
+data/
+*.csv
+arrhythmia.data
+# Hasil yang bisa dibuat ulang
+hasil_gambar/
+# Python / Jupyter
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.DS_Store
